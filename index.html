@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CondoGest — Gestão condominial sem papel</title>
+<meta name="description" content="O CondoGest organiza despesas, pagamentos, prestadores e relatórios do seu condomínio em um único painel. Chega de planilhas e papelada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/style.css">
+<link rel="shortcut icon" href="./assets/images/favicon.jpg" type="image/jpeg">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#" class="logo">
+      <svg class="logo-mark" viewBox="0 0 24 24" fill="none"><path d="M12 3 3 10v11h18V10L12 3Z" stroke="#F3EEE3" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 12.3l2.4 2.4 4.6-4.9" stroke="#F2664B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Condo<span class="gest">Gest</span>
+    </a>
+    <div class="nav-links">
+      <a href="#produto">Produto</a>
+      <a href="#publico">Para quem é</a>
+      <a href="#persona">Como funciona</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#cta" class="btn btn-ghost">Entrar</a>
+      <a href="#cta" class="btn btn-coral">Quero testar</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow mono"><span class="dot"></span>Em breve · condogest.app</span>
+    <h1>Gestão condominial <span class="accent">sem papel.</span></h1>
+    <p class="sub">O CondoGest substitui planilhas, pastas e grupos de WhatsApp por um painel único: despesas, pagamentos, prestadores e relatórios — organizados e acessíveis de qualquer lugar.</p>
+    <div class="hero-actions">
+      <a href="#cta" class="btn btn-coral">Entrar na lista de espera →</a>
+      <a href="#produto" class="btn btn-ghost">Ver como funciona</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="num"><span class="accent">8</span> módulos</div><div class="label">do cadastro ao relatório financeiro</div></div>
+      <div class="stat"><div class="num">1 painel</div><div class="label">para substituir Excel, papel e apps soltos</div></div>
+      <div class="stat"><div class="num">~80 un.</div><div class="label">é o porte de condomínio que o CondoGest atende melhor</div></div>
+    </div>
+  </div>
+
+  <div class="wrap panel-shell reveal">
+    <div class="panel-window">
+      <div class="panel-bar">
+        <span></span><span></span><span></span>
+        <span class="label">condogest.app/painel</span>
+      </div>
+      <div class="panel-body">
+        <div class="panel-greet">
+          <div>
+            <h3>Boa tarde, Roberto 👋</h3>
+            <p>Edifício Reitor Parque Verde · maio/2026</p>
+          </div>
+          <div class="avatar"></div>
+        </div>
+        <div class="cards-row">
+          <div class="mini-card"><div class="ic" style="background:#FDECE8;color:var(--coral)">$</div><div class="num">R$ 12,8k</div><div class="lab">Receita · maio</div></div>
+          <div class="mini-card"><div class="ic" style="background:#FBF1DF;color:var(--amber)">⚑</div><div class="num">R$ 9,3k</div><div class="lab">Despesas · maio</div></div>
+          <div class="mini-card"><div class="ic" style="background:#E7F0EE;color:var(--teal)">✓</div><div class="num">97%</div><div class="lab">Adimplência</div></div>
+          <div class="mini-card"><div class="ic" style="background:#E7F0EE;color:var(--teal)">⌂</div><div class="num">4</div><div class="lab">Prestadores ativos</div></div>
+        </div>
+        <div class="graphs-row">
+          <div class="graph-box">
+            <div class="t">Histórico de pagamentos</div>
+            <svg class="sparkline" viewBox="0 0 300 70" preserveAspectRatio="none">
+              <polyline points="0,50 40,40 80,45 120,25 160,30 200,15 240,20 300,8" fill="none" stroke="#F2664B" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <div class="graph-box donut-wrap">
+            <svg width="80" height="80" viewBox="0 0 36 36">
+              <circle cx="18" cy="18" r="15.5" fill="none" stroke="#EAE3D4" stroke-width="4"/>
+              <circle cx="18" cy="18" r="15.5" fill="none" stroke="#134C47" stroke-width="4" stroke-dasharray="60 100" stroke-linecap="round" transform="rotate(-90 18 18)"/>
+              <circle cx="18" cy="18" r="15.5" fill="none" stroke="#F2664B" stroke-width="4" stroke-dasharray="25 100" stroke-dashoffset="-60" stroke-linecap="round" transform="rotate(-90 18 18)"/>
+            </svg>
+            <div style="font-size:11px;color:var(--ink-soft)">Chamados<br>por categoria</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="problem" id="produto">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">01 — o problema</span>
+      <h2>A gestão manual custa tempo — e confiança.</h2>
+      <p>Síndicos ainda administram prédios inteiros com ferramentas que não foram feitas para isso. O resultado: noites perdidas e moradores sem clareza sobre para onde vai o dinheiro.</p>
+    </div>
+    <div class="problem-grid reveal">
+      <div class="problem-card">
+        <div class="x">✕</div>
+        <h4>Recibos em pastas físicas</h4>
+        <p>Notas e boletos se perdem, e a prestação de contas vira um trabalho manual de fim de mês.</p>
+      </div>
+      <div class="problem-card">
+        <div class="x">✕</div>
+        <h4>Cobranças por WhatsApp</h4>
+        <p>Pagamentos e inadimplência ficam espalhados em conversas, sem nenhum histórico organizado.</p>
+      </div>
+      <div class="problem-card">
+        <div class="x">✕</div>
+        <h4>Excel para prestar contas</h4>
+        <p>Relatórios são montados do zero a cada assembleia, sem padrão e sem transparência automática.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">02 — a solução</span>
+      <h2>Tudo o que um condomínio precisa, em um painel.</h2>
+      <p>Da entrada de um morador ao relatório financeiro da assembleia — o CondoGest organiza cada etapa da rotina condominial.</p>
+    </div>
+    <div class="features-grid reveal">
+      <div class="feature-card"><div class="ic" style="background:#E7F0EE;color:var(--teal)">⌂</div><h4>Cadastro de condomínios</h4><p>Estruture cada edifício, suas unidades e dados administrativos em um só lugar.</p></div>
+      <div class="feature-card"><div class="ic" style="background:#FDECE8;color:var(--coral)">◉</div><h4>Cadastro de moradores</h4><p>Centralize contatos e histórico de cada unidade, sem planilhas paralelas.</p></div>
+      <div class="feature-card"><div class="ic" style="background:#FBF1DF;color:var(--amber)">🛠</div><h4>Prestadores de serviço</h4><p>Histórico, avaliação e contatos de cada prestador, sempre acessíveis.</p></div>
+      <div class="feature-card"><div class="ic" style="background:#E7F0EE;color:var(--teal)">$</div><h4>Registro de despesas</h4><p>Lance despesas e categorize gastos sem depender de notas avulsas.</p></div>
+      <div class="feature-card"><div class="ic" style="background:#FDECE8;color:var(--coral)">✓</div><h4>Controle de pagamentos</h4><p>Saiba quem pagou, quem deve e envie lembretes automáticos.</p></div>
+      <div class="feature-card"><div class="ic" style="background:#FBF1DF;color:var(--amber)">⏱</div><h4>Histórico de serviços</h4><p>Consulte rapidamente o que já foi feito — e por quem.</p></div>
+      <div class="feature-card"><div class="ic" style="background:#E7F0EE;color:var(--teal)">▤</div><h4>Relatórios financeiros</h4><p>Documentos prontos para apresentar em assembleias, sem montagem manual.</p></div>
+      <div class="feature-card"><div class="ic" style="background:#FDECE8;color:var(--coral)">▲</div><h4>Painel de gastos mensais</h4><p>Visualize receitas, despesas e inadimplência em tempo real.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="audience" id="publico">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="mono">03 — público-alvo</span>
+      <h2>Para quem administra prédios — e não tem tempo a perder.</h2>
+      <p>O CondoGest foi desenhado para três perfis que vivem a mesma dor: organizar a gestão de um condomínio sem virar a noite no Excel.</p>
+    </div>
+    <div class="aud-grid reveal">
+      <div class="aud-card">
+        <div class="ic" style="background:rgba(242,102,75,0.14);color:var(--coral)">⌂</div>
+        <h4>Síndicos residenciais</h4>
+        <p>Profissionais ou moradores que assumem a administração e precisam organizar finanças, contratos e serviços sem complicação.</p>
+        <span class="tag">Persona principal</span>
+      </div>
+      <div class="aud-card">
+        <div class="ic" style="background:rgba(240,169,60,0.16);color:var(--amber)">💼</div>
+        <h4>Pequenas administradoras</h4>
+        <p>Empresas que cuidam de poucos condomínios e precisam de uma ferramenta enxuta, com relatórios prontos para assembleias.</p>
+        <span class="tag">Segmento B2B</span>
+      </div>
+      <div class="aud-card">
+        <div class="ic" style="background:rgba(27,92,86,0.5);color:#9FD8CE">⌂</div>
+        <h4>Condomínios pequenos e médios</h4>
+        <p>Edifícios de até ~80 unidades, onde a gestão ainda é manual e cada centavo conta. O CondoGest cabe no bolso e na rotina.</p>
+        <span class="tag">Mercado-alvo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="persona" id="persona">
+  <div class="wrap persona-box">
+    <div class="persona-card reveal">
+      <div class="avatar-lg"></div>
+      <h3>Roberto Almeida</h3>
+      <div class="role">Síndico residencial · persona principal</div>
+      <p style="font-size:14px;color:var(--ink-soft);margin-bottom:18px;">Reúne notas em pastas físicas, cobra pagamentos pelo WhatsApp e presta contas no Excel — contratando prestadores por indicação.</p>
+      <ul class="persona-list">
+        <li>Gasta noites organizando recibos</li>
+        <li>Moradores cobram transparência</li>
+        <li>Esquece serviços pendentes</li>
+        <li>Não tem histórico fácil de consultar</li>
+      </ul>
+    </div>
+    <div class="persona-cols reveal">
+      <div>
+        <span class="mono">Objetivos</span>
+        <ul class="persona-list">
+          <li>Apresentar relatórios claros nas assembleias</li>
+          <li>Reduzir tempo gasto com burocracia</li>
+          <li>Manter prestadores e serviços em um só lugar</li>
+        </ul>
+      </div>
+      <div>
+        <span class="mono">Onde encontrá-lo</span>
+        <ul class="persona-list">
+          <li>Instagram e Facebook, uso diário</li>
+          <li>Grupos de síndicos no WhatsApp</li>
+          <li>YouTube, em busca de tutoriais</li>
+          <li>Indicação de outros síndicos</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="cta">
+    <div class="cta-wrap">
+      <h2>Síndico, organize tudo num só lugar.</h2>
+      <p>O CondoGest está em fase de lançamento. Entre na lista de espera e seja avisado assim que o painel abrir.</p>
+      <a href="#" class="btn btn-coral">Quero saber mais →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <svg class="logo-mark" viewBox="0 0 24 24" fill="none"><path d="M12 3 3 10v11h18V10L12 3Z" stroke="#F3EEE3" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 12.3l2.4 2.4 4.6-4.9" stroke="#F2664B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Condo<span class="gest">Gest</span>
+        </a>
+        <p>Mude a organização do seu condomínio e fuja das planilhas.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Produto</h5>
+          <a href="#produto">Funcionalidades</a>
+          <a href="#publico">Para quem é</a>
+          <a href="#persona">Como funciona</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contato</h5>
+          <a href="https://www.instagram.com/condogest_" target="_blank" rel="noopener">@condogest_ no Instagram</a>
+          <a href="mailto:contato@condogest.app">contato@condogest.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CondoGest. Todos os direitos reservados.</span>
+      <span>Matheus Batista Luna · Caio Emmanuel · Gabriel Freitas — UNIFACISA</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); } });
+  },{threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
